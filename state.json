@@ -4,7 +4,9 @@
   "reeled": [
     "0001-first-week#1",
     "0002-holidays-after#1",
-    "0003-not-enough#1"
+    "0003-not-enough#1",
+    "0004-texting-easier#1"
   ],
-  "last_reel_date": "2026-12-01"
+  "last_reel_date": "2026-12-01",
+  "last_reel_slot": "2026-12-01T20"
 }
